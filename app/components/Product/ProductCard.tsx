@@ -1,7 +1,7 @@
 import s from '../welcome/welcome.module.css'
 import type { IProductCard } from "~/components/Product/ProductCard.type"
 import { Link } from "react-router";
-import { useCartActions } from '../Hooks/useCartActions'
+import { useCartActions } from '../../../src/lib/hook/useCartActions'
 import podarok from '..//..//img/podarok.png'
 import none from '..//..//img/button_none.png'
 import { useState } from 'react';
@@ -64,7 +64,7 @@ const ProductCard = ({ product, onProductClick }: ProductProps) => {
                     <img src={product.image} className={s.filter_castle_img} />
                 </div>
 
-                <h2 
+                <h2
                     className={`${s.price_card_name_p} ${isExpanded ? s.expanded : ''}`}
                     onClick={handleTitleClick}
                 >

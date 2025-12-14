@@ -1,5 +1,5 @@
 import { useState, useMemo } from 'react';
-import type { IProductCard } from '../Product/ProductCard.type'
+import type { IProductCard } from '../../../app/components/Product/ProductCard.type'
 
 export interface FilterState {
     category: string;

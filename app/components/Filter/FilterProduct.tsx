@@ -1,6 +1,6 @@
 
 import React from 'react';
-import type { FilterState } from '../Hooks/useProductFilter';
+import type { FilterState } from '../../../src/lib/hook/useProductFilter';
 import s from "../welcome/welcome.module.css"
 interface FilterProductProps {
     filters: FilterState;

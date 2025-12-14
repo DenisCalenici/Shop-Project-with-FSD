@@ -5,7 +5,7 @@ import ProductList from './ProductList'
 import type { IProductCard } from './ProductCard.type'
 import arrow from '../../img/Vector_2.png'
 import FilterProduct from '../Filter/FilterProduct';
-import { useProductFilter } from '../Hooks/useProductFilter';
+import { useProductFilter } from '../../../src/lib/hook/useProductFilter';
 
 const Product = () => {
     const [products, setProducts] = useState<IProductCard[] | null>(null);
@@ -196,7 +196,7 @@ const Product = () => {
         const nextIndex = (currentIndex + 1) % sortOptions.length;
         updateSortBy(sortOptions[nextIndex]);
         setCurrentPage(1);
-    }; 
+    };
     const handleApplyFilter = () => {
         setShowFilters(!showFilters);
     };
@@ -211,7 +211,7 @@ const Product = () => {
         }
     };
 
-   
+
     useEffect(() => {
         setCurrentPage(1);
     }, [filters, filteredProducts.length]);
@@ -302,6 +302,6 @@ const Product = () => {
             </div>
         </div>
     )
-} 
+}
 
 export default Product

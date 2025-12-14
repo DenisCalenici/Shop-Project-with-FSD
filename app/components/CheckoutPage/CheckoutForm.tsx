@@ -8,7 +8,7 @@ import { useParams } from 'react-router-dom';
 import { useCart } from '../welcome/Context/CartContext';
 import LoadingOverlay from '../LoadingOverlay/LoadingOverlay';
 import type { IProductCard } from '.././Product/ProductCard.type'
-import { fetchProductById } from '../../api/product';
+import { fetchProductById } from '../../../src/lib/api/product';
 interface CheckoutFormProps {
     surname: string;
     name: string;

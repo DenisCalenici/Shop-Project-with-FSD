@@ -1,5 +1,5 @@
 
-import type { IProductCard } from '../components/Product/ProductCard.type';
+import type { IProductCard } from '../../../app/components/Product/ProductCard.type';
 
 export const fetchProductById = async (id: number): Promise<IProductCard | null> => {
     try {

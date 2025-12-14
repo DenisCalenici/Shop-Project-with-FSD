@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom';
 import { useEffect, useState } from 'react';
-import { fetchProductById } from '../../api/product';
+import { fetchProductById } from '../../../src/lib/api/product';
 import type { IProductCard } from '../Product/ProductCard.type';
 import Layout from '../Layout/Layout';
 import UlContainer from '../welcome/UlContainer/UlContainer';
@@ -13,7 +13,7 @@ import offButton from '../../img/off_button.png';
 import onButton from '../../img/open_button.png';
 import ProductSpecs from './productSpecs';
 import LoadingOverlay from '../../components/LoadingOverlay/LoadingOverlay';
-import { useCartActions } from '../Hooks/useCartActions';
+import { useCartActions } from '../../../src/lib/hook/useCartActions';
 
 const ProductPage = () => {
   const { id } = useParams<{ id: string }>();
