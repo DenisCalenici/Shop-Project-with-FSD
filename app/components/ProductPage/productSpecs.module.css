@@ -1,0 +1,379 @@
+.container_description {
+
+    margin: 0 auto;
+    max-width: 1240px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 270px;
+}
+
+.description_1 {
+    width: 605px;
+    height: 270px;
+    opacity: 1;
+    gap: 20px;
+}
+
+.description_table {
+    gap: 20px;
+}
+
+.description_button {
+    border: none;
+    background: white;
+    margin: 0px 5px;
+    font-family: SF Pro Text;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+
+.description_2 {
+    width: 605px;
+    height: 290px;
+    opacity: 1;
+    gap: 20px;
+}
+
+.description_td_1 {
+    width: 260px;
+    font-family: SF Pro Text;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.description_td {
+    width: 290px;
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.container_button {
+
+    margin: 20px auto;
+    max-width: 1240px;
+    height: 1000px;
+}
+
+.description_button {
+
+    transition: all 0.3s ease;
+}
+
+.description_button.active {
+    border-bottom: 1px solid #0e34f6;
+}
+
+.description_tr {
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.description_tbody {
+    max-width: 605px;
+    height: 270px;
+
+}
+
+.reviews_container {
+    display: grid;
+    max-width: 1240px;
+    grid-template-columns: 2fr 1fr;
+}
+
+.reviews_p {
+    margin: 10px;
+    opacity: 1;
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    color: #454F5B;
+}
+
+.product_features {
+    margin: 0px 10px;
+}
+
+.reviews_h3 {
+
+    font-family: SF Pro Text;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+.comments_section {
+    height: 600px;
+    max-width: 1240px;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    margin: 20px;
+}
+
+.comment {
+    border: 1px solid #d3d3d3;
+    margin-bottom: 20px;
+}
+
+.comment_header {
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 817px;
+    border-bottom: 1px solid #d3d3d3;
+}
+
+.comment_body {
+
+    padding: 10px;
+    max-width: 769px;
+    opacity: 1;
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.comment_footer_button {
+    width: 92px;
+    height: 26px;
+    border: none;
+    background: white;
+    padding: 0;
+
+
+
+}
+
+.comment_footer_button img {
+    padding: 0px 5px;
+}
+
+.comment_footer_span {
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+
+}
+
+.comment_footer_span img {
+
+    width: 15px;
+    height: 15px;
+
+}
+
+/* Стили для звезд рейтинга */
+.star_rating {
+    display: flex;
+    align-items: center;
+    place-content: end;
+    gap: 10px;
+}
+
+.star_rating_form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.stars {
+    display: flex;
+    gap: 2px;
+}
+
+.star {
+    font-size: 20px;
+    color: #ddd;
+    transition: color 0.2s;
+}
+
+.star.filled {
+    color: #FFD700;
+}
+
+
+
+.star.half {
+    background: linear-gradient(90deg, #FFD700 50%, #ddd 50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.rating_value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #666;
+}
+
+/* Стили для формы отзыва */
+.leave_a_review {
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+}
+
+.leave_a_review h3 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.rating_container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.rating_container label {
+    font-weight: 500;
+    color: #555;
+}
+
+.review_form {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.review_textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    transition: border-color 0.2s;
+}
+
+.review_textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.char_counter {
+    text-align: right;
+    font-size: 12px;
+    color: #666;
+}
+
+.submit_button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.2s;
+}
+
+.submit_button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.submit_button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.name_form {
+    font-family: SF Pro Display;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    padding: 10px 0px;
+
+}
+
+.submit_review_button {
+    margin: 0px 5px;
+    padding: 0px;
+    width: 345px;
+    height: 50px;
+    color: white;
+    background: #4295E4;
+}
+
+.input_form {
+    width: 345px;
+    height: 48px;
+
+    border: 1px solid #E4E7E9;
+
+
+
+
+}
+
+.input_form:placeholder-shown {
+    padding-left: 10px;
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.comment_input:placeholder-shown {
+    padding-left: 10px;
+    font-family: SF Pro Text;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.comment_input {
+    width: 345px;
+    height: 140px;
+    border-color: #E4E7E9;
+}
+
+@media (max-width: 1150px) {
+    .container_description {
+        margin: 0 auto;
+        max-width: 1150px;
+        grid-template-columns: 1fr;
+    }
+
+    .reviews_container {
+        margin: 0 auto;
+        max-width: 1150px;
+        grid-template-columns: 1fr;
+    }
+
+    .comments_section {
+        display: grid;
+        max-width: 1150px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+}
